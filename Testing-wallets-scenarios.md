@@ -1,4 +1,24 @@
 Bitshares UI wallet:
+1. Testing creating account with Transfer BTS to Bitshares EOS dialog:
+* a. Go to 'deposit-withdraw' page
+* b. Select Bitshares EOS
+* c. Open Transfer BTS to Bitshares EOS dialog
+* d. Type Bitshares EOS account
+* e. Create one account
+2. Testing sending BTS to existing account with Transfer BTS to Bitshares EOS dialog:
+* a. Go to 'deposit-withdraw' page
+* b. Select Bitshares EOS
+* c. Open Transfer BTS to Bitshares EOS dialog
+* d. Type Bitshares EOS account
+* e. Check validation
+* f. Send some BTS
+3. Testing sending BROWNIE.PTS to existing account with Transfer BTS to Bitshares EOS dialog:
+* a. Go to 'deposit-withdraw' page
+* b. Select Bitshares EOS
+* c. Open Transfer BTS to Bitshares EOS dialog
+* d. Select BROWNIE.PTS
+* e. Type Bitshares EOS account
+* f. Send some BROWNIE.PTS
 
 Greymass wallet:
 1. Check if tokens are displaying correctly.
