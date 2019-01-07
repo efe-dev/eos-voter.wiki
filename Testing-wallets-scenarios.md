@@ -1,6 +1,5 @@
 Bitshares UI wallet:
 1. Testing creating account with Transfer BTS to Bitshares EOS dialog:
-- [ ] x
 * a. Go to 'deposit-withdraw' page
 * b. Select Bitshares EOS
 * c. Open Transfer BTS to Bitshares EOS dialog
